@@ -1,0 +1,19 @@
+# Build outputs
+*.o
+*.elf
+src/Trainer.bin
+src/MENU.BIN
+src/TRlinker
+src/TRlinker.exe
+src/gagaintro_disc.bin
+src/gagaintro_disc.bin.lzo
+
+# Exit program given with GINEXIT=..., not part of this project
+GINEXIT.BIN
+GinExit.bin
+
+# Selfboot disc: only IP.BIN is versioned, the rest is generated or copied
+.package/
+*.cdi
+cd_root/00*.BIN
+cd_root/LICENSE*
